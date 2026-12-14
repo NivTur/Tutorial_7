@@ -17,3 +17,4 @@ The format (copy the shape, not the words):
 
 ## My log
 
+- W07 · GitHub Copilot CLI (<model>) · Used for: wrote max_distance_km in drone.py from my SC6 tests · Checked by: 25 passed, git diff showed only drone.py changed; I read every edit before I said yes
